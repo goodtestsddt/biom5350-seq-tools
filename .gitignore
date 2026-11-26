@@ -1,0 +1,6 @@
+#Jupyter / Cocalc
+.ipynb_checkpoints/
+*.sage-chat
+*.term
+
+#Python
