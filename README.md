@@ -1,6 +1,9 @@
 # biom5350-seq-tools
-Sequence utilities for BIOM5350
+python gc_content.py example.fasta
 
-Edited on GitHub to test git pull.
-Work in progress - not ready to commit
+output: at and gc content of a sequence
+
+name: Yen-Chang (Mark) Lee
+
+course: BIOM 5350
 
